@@ -1,5 +1,119 @@
 [
  {
+  "version": "0.0.2.28",
+  "date": "2026-11-27",
+  "notes": {
+   "es": {
+    "highlight": "Las ayudas que salen al pasar el ratón ya se leen bien",
+    "sections": [
+     {
+      "title": "Cambios",
+      "items": [
+       "Si intentas usar una habilidad que aún no conoces, el aviso te dice a qué nivel se aprende o qué maestro la enseña."
+      ]
+     },
+     {
+      "title": "Correcciones",
+      "items": [
+       "Arreglado un fallo por el que, en la granja de Polli, los botones de su ficha preguntaban si te referías a él o a la granja.",
+       "Arreglado un fallo que dejaba ver el texto de debajo a través de las ayudas que salen al pasar el ratón."
+      ]
+     }
+    ]
+   },
+   "en": {
+    "highlight": "Hover help is easy to read again",
+    "sections": [
+     {
+      "title": "Changes",
+      "items": [
+       "Trying a skill you don't know yet now tells you the level it opens at, or which trainer teaches it."
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "Fixed a bug where, at Polli's farm, the buttons on his card asked whether you meant him or the farm.",
+       "Fixed a bug that let the text underneath show through the hover help."
+      ]
+     }
+    ]
+   },
+   "fr": {
+    "highlight": "Les bulles d'aide se lisent de nouveau bien",
+    "sections": [
+     {
+      "title": "Changements",
+      "items": [
+       "Si tu essaies une compétence que tu ne connais pas encore, le message indique à quel niveau elle s'apprend ou quel maître l'enseigne."
+      ]
+     },
+     {
+      "title": "Corrections",
+      "items": [
+       "Correction d'un bug qui, à la ferme de Polli, faisait demander par les boutons de sa fiche si tu parlais de lui ou de la ferme.",
+       "Correction d'un bug qui laissait voir le texte en dessous à travers les bulles d'aide."
+      ]
+     }
+    ]
+   },
+   "de": {
+    "highlight": "Die Hilfe beim Überfahren mit der Maus ist wieder gut lesbar",
+    "sections": [
+     {
+      "title": "Änderungen",
+      "items": [
+       "Versuchst du eine Fähigkeit, die du noch nicht kennst, sagt dir die Meldung, ab welcher Stufe du sie lernst oder welcher Lehrmeister sie beibringt."
+      ]
+     },
+     {
+      "title": "Fehlerbehebungen",
+      "items": [
+       "Fehler behoben, durch den auf Pollis Hof die Knöpfe seiner Karte fragten, ob du ihn oder den Hof meinst.",
+       "Fehler behoben, durch den der Text darunter durch die Hilfe beim Überfahren mit der Maus durchschien."
+      ]
+     }
+    ]
+   },
+   "it": {
+    "highlight": "I suggerimenti al passaggio del mouse si leggono di nuovo bene",
+    "sections": [
+     {
+      "title": "Modifiche",
+      "items": [
+       "Se provi un'abilità che non conosci ancora, il messaggio ti dice da che livello si impara o quale maestro la insegna."
+      ]
+     },
+     {
+      "title": "Correzioni",
+      "items": [
+       "Corretto un errore per cui, alla fattoria di Polli, i pulsanti della sua scheda chiedevano se intendevi lui o la fattoria.",
+       "Corretto un errore che lasciava trasparire il testo sottostante attraverso i suggerimenti al passaggio del mouse."
+      ]
+     }
+    ]
+   },
+   "pt": {
+    "highlight": "As ajudas que aparecem ao passar o rato já se leem bem",
+    "sections": [
+     {
+      "title": "Alterações",
+      "items": [
+       "Se tentares usar uma habilidade que ainda não conheces, o aviso diz-te a partir de que nível se aprende ou que mestre a ensina."
+      ]
+     },
+     {
+      "title": "Correções",
+      "items": [
+       "Corrigido um erro em que, na quinta de Polli, os botões da ficha dele perguntavam se te referias a ele ou à quinta.",
+       "Corrigido um erro que deixava ver o texto de baixo através das ajudas que aparecem ao passar o rato."
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
   "version": "0.0.2.27",
   "date": "2026-11-13",
   "notes": {
